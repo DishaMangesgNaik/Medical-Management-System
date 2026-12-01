@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareConnect | Medical Management</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>♡ CareConnect</h2>
+    <p class="menu-title">MAIN MENU</p>
+    <a class="active" href="#">▦ Dashboard</a>
+    <a href="#residents">♙ Residents</a>
+    <a href="#medicines">✚ Medicines</a>
+    <a href="#appointments">▣ Appointments</a>
+    <a href="#records">♥ Medical Records</a>
+    <p class="menu-title">OTHER</p>
+    <a href="#about">ⓘ About Us</a>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <h1>Dashboard</h1>
+        <p>Welcome to CareConnect Medical Management System</p>
+      </div>
+      <div class="profile">Admin</div>
+    </header>
+
+    <section class="welcome">
+      <h2>Healthcare with Care &amp; Compassion 💙</h2>
+      <p>Manage residents, medicines and medical appointments in one place.</p>
+    </section>
+
+    <section class="stats">
+      <article class="card"><span>Total Residents</span><h2 id="residentCount">2</h2><p>Sample registered residents</p></article>
+      <article class="card"><span>Appointments</span><h2>08</h2><p>Sample scheduled visits</p></article>
+      <article class="card"><span>Medicine Records</span><h2>15</h2><p>Sample medicine entries</p></article>
+      <article class="card"><span>Health Alerts</span><h2>03</h2><p>Sample alerts</p></article>
+    </section>
+
+    <section class="panel" id="residents">
+      <div class="panel-heading">
+        <div><h2>Resident Management</h2><p>Manage old age home residents</p></div>
+        <button onclick="addResident()">+ Add Resident</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Name</th><th>Age</th><th>Room</th><th>Status</th></tr></thead>
+          <tbody id="residentTable">
+            <tr><td>Sample Resident 1</td><td>72</td><td>101</td><td><span class="status">Active</span></td></tr>
+            <tr><td>Sample Resident 2</td><td>68</td><td>102</td><td><span class="status">Active</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="panel" id="medicines"><h2>Medicine Management</h2><p>Track medicine schedules and availability.</p><div class="info">Medicine records can be managed here.</div></article>
+      <article class="panel" id="appointments"><h2>Doctor Appointments</h2><p>Manage upcoming doctor visits.</p><div class="info">Appointment details can be managed here.</div></article>
+    </section>
+
+    <section class="panel" id="records"><h2>Medical Records</h2><p>Maintain resident medical history and reports.</p></section>
+    <section class="panel" id="about"><h2>About CareConnect</h2><p>A community project designed to support organized healthcare management in old age homes.</p></section>
+    <footer>© 2026 CareConnect | Community Project</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
